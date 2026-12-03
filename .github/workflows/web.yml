@@ -1,0 +1,31 @@
+# Publica la web (iPhone) y el APK, y copia cada hora el ranking de La Sally Racing a lsr.html
+name: Web
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ranking de La Sally
+        run: curl -fsSL -A "CatalunyaMini4WD-web" -m 30 https://lasallyracing.es/eventos-lasallyracing -o site/lsr.html || echo "No se pudo leer La Sally; se publica sin actualizar"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: d
+        uses: actions/deploy-pages@v4
