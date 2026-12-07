@@ -1,0 +1,53 @@
+<body>
+<div id="app">
+<header><canvas id="flag"></canvas><div class="hd"><img src="__LOGO__" alt="Catalunya Mini 4WD Racing Club"><div><h1>Catalunya Mini&nbsp;4WD</h1><span class="sub" id="hdr">Editor de pista</span></div></div><button id="lang" class="langbtn" data-ta="Ajustes">ES</button></header><div class="checker"></div>
+<main>
+ <!-- PISTA -->
+ <section class="view on" id="v-track">
+  <div class="stats" id="stats"></div>
+  <div class="stage" id="stage"><canvas id="cv"></canvas>
+   <div class="tname" id="tname"></div>
+   <div class="selbar" id="selbar" hidden>
+    <span id="s-name"></span>
+    <button class="btn sm" id="s-prev" data-ta="Mover atrás">◀</button>
+    <button class="btn sm" id="s-next" data-ta="Mover adelante">▶</button>
+    <button class="btn sm" id="s-flip" data-t="Invertir">Invertir</button>
+    <button class="btn sm" id="s-repl" data-t="Cambiar">Cambiar</button>
+    <button class="btn sm" id="s-x" data-ta="Quitar selección">✕</button>
+   </div>
+   <div class="floatbar">
+    <button class="btn" id="b-fit" data-ta="Encajar vista"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <button class="btn" id="b-zi" data-ta="Acercar">+</button>
+    <button class="btn" id="b-zo" data-ta="Alejar">−</button>
+   </div>
+  </div>
+  <div class="palette" id="palette"></div>
+  <div class="actions">
+   <button class="btn sm" id="b-undo" data-t="↶ Deshacer">↶ Deshacer</button>
+   <button class="btn sm" id="b-del" data-t="Borrar pieza">Borrar pieza</button>
+   <button class="btn sm blue" id="b-save" data-t="Guardar">Guardar</button>
+   <button class="btn sm" id="b-tracks" data-t="Mis pistas">Mis pistas</button>
+   <button class="btn sm" id="b-more" data-ta="Más opciones">⋯</button>
+   <span hidden><button id="b-end"></button><button id="b-img"></button><button id="b-share"></button><button id="b-new"></button></span>
+  </div>
+ </section>
+ <!-- TORNEO -->
+ <section class="view" id="v-tour"></section>
+ <!-- GARAJE -->
+ <section class="view" id="v-garage"></section>
+ <!-- CONSEJOS -->
+ <section class="view" id="v-tips"></section>
+ <!-- CLUB -->
+ <section class="view" id="v-club"></section>
+</main>
+<nav id="nav">
+ <button data-v="club" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span data-t="Inicio">Inicio</span></button>
+ <button data-v="track"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="12" rx="6"/><rect x="7" y="9.5" width="10" height="5" rx="2.5"/></svg><span data-t="Circuitos">Circuitos</span></button>
+ <button data-v="tour"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4h8v4a4 4 0 0 1-8 0zM6 5H3v2a3 3 0 0 0 4 2.8M18 5h3v2a3 3 0 0 1-4 2.8M12 12v4M8 20h8M9 16h6v4H9z"/></svg><span data-t="Torneos">Torneos</span></button>
+ <button data-v="garage"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10l9-6 9 6v10H3z"/><path d="M7 20v-6h10v6M7 17h10"/></svg><span data-t="Garaje">Garaje</span></button>
+ <button data-v="tips"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><span data-t="Consejos">Consejos</span></button>
+</nav>
+<div class="modal" id="modal"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast"></div>
+</div>
+
