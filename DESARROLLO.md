@@ -1,4 +1,4 @@
-# Catalunya Mini 4WD · v0.10
+# Catalunya Mini 4WD · v0.12
 
 App del club (Android + web) creada por Gorek para la comunidad catalana: editor de pistas Japan Cup,
 torneos con el reglamento del club, garaje, consejos por pista y club (próxima carrera + campeonato
@@ -53,6 +53,25 @@ Compilar: `KS=firma/catalunya-mini4wd.jks KS_PASS=… tools/build-apk.sh`.
 ## Colores de piezas
 Igualados a los assets de la web (1 px = 1 cm): puente y puente del cambio de carril verdes (sin sombra), bank azul; la ondulada va del color de la recta
 (constante `SKIN` en `src/app.js`).
+
+## v0.12
+- Circuitos › ⋯ › Mis piezas: inventario por pieza física (`m4b.inv`; curva = L o R, cambio = X o Y, rampa = U o D).
+  Avisa de las que faltan para la pista actual.
+- Cerrar pista automáticamente (botón azul cuando está abierta): A* sobre rumbos de 45° (`closeTails`), exige volver
+  al origen con rumbo 0, altura 0 y rotación de carriles; descarta colas que pisan la pista (`overlaps`) o que no caben
+  en el inventario.
+- Generar pistas: paseo aleatorio sin pisarse + cierre automático; tamaño pequeña/mediana/grande; cambia rectas por
+  ondulada/salto si hay. No usa rampas ni puentes (pendiente).
+- Torneo: botón azul de «siguiente paso» (0.11.1).
+
+## v0.11
+- Torneo: botón «Se salieron todos» en cada carrera (`win=-1`): cuenta como hecha y nadie suma victoria.
+- Desempates explicados (plaza de final: el ganador va a la final y el resto a la semifinal; plaza de semifinal).
+  La lógica ya era: desempate por el corte del top 3 y después por el del top 6.
+- Torneos guardados (`m4b.history`, copia completa en `tour`): al finalizar, y también al pulsar «Nuevo torneo» o
+  importar encima (sin terminar). Ver, reabrir, compartir y borrar. «Puntos acumulados» por categoría con los
+  torneos terminados (15-12-10-8-6-4).
+- Notas del B-MAX: saltos de línea, **negrita** y *cursiva* (0.10.1).
 
 ## v0.10 (feedback del club)
 - Menú: Inicio · Circuitos · Torneos · Garaje · Consejos. La app se abre siempre en Inicio (antes «Club»).
