@@ -10,3 +10,6 @@ s=s[:i]+"const I18N={ca:"+json.dumps(ca,ensure_ascii=False)+",\nit:"+json.dumps(
 open(p,'w',encoding='utf-8').write(s)
 miss=[k for k in set(re.findall(r"T\('((?:[^'\\]|\\.)*)'",s)) if k not in TR]
 print('Sin traducir:',miss or 'ninguno')
+b=open(os.path.join(R,'src','body.html'),encoding='utf-8').read()
+mb=[k for k in set(re.findall(r'data-ta?="([^"]+)"',b)) if k not in TR and re.search('[a-zA-Z]',k)]
+print('Sin traducir en body.html:',mb or 'ninguno')

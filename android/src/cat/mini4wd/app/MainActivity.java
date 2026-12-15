@@ -53,6 +53,13 @@ public class MainActivity extends Activity {
         super.onCreate(state);
         if (Build.VERSION.SDK_INT < 35) getWindow().setStatusBarColor(0xFFB30F16);
         web = new WebView(this);
+        // Android 13+ (y obligatorio con targetSdk 36 en Android 16): el botón/gesto Atrás llega por aquí, no por onBackPressed
+        if (Build.VERSION.SDK_INT >= 33) {
+            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(
+                android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, new android.window.OnBackInvokedCallback() {
+                    @Override public void onBackInvoked() { handleBack(); }
+                });
+        }
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
@@ -256,11 +263,14 @@ public class MainActivity extends Activity {
     }
 
     @Override
-    public void onBackPressed() {
+    public void onBackPressed() { handleBack(); }
+
+    // Atrás: cierra la ventana abierta o vuelve a Inicio; en Inicio, manda la app al fondo
+    private void handleBack() {
         web.evaluateJavascript("(window.appBack&&window.appBack())?'1':'0'", new ValueCallback<String>() {
             @Override
             public void onReceiveValue(String v) {
-                if (v == null || !v.contains("1")) finish();
+                if (v == null || !v.contains("1")) moveTaskToBack(true);
             }
         });
     }
