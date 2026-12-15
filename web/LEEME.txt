@@ -1,0 +1,14 @@
+Catalunya Mini 4WD - versión 0.4
+
+Cómo tenerla en Android gratis:
+1. Crea un repositorio público en GitHub y sube estos archivos.
+2. Settings > Pages > Deploy from branch (main). Tendrás una web tipo https://TUUSUARIO.github.io/mini4wd/
+3. Ábrela en Chrome del móvil > menú ⋮ > "Añadir a pantalla de inicio" / "Instalar app".
+   Funciona sin internet una vez abierta.
+4. (Opcional) APK para repartir o subir a Google Play: mete esa URL en https://www.pwabuilder.com
+   y descarga el paquete Android. Es gratis; publicar en Play cuesta una cuota única de Google.
+
+Club sin servidor:
+- El organizador usa Club > "Soy organizador" y pega el mensaje en el grupo de WhatsApp.
+- O publica una hoja de Google como CSV (Archivo > Compartir > Publicar en la web > CSV)
+  con columnas nombre,puntos y filas #evento,#fecha,#lugar,#pista; cada piloto pone ese enlace en Club > Fuente automática.

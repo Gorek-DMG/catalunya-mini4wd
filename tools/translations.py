@@ -541,3 +541,21 @@ TR.update({
 TR.update({'Dar por terminada': ('Donar per acabada', 'Segna come conclusa'), 'Carrera quitada': ('Cursa treta', 'Gara rimossa'), 'Anunciar próxima carrera (desmárcalo si solo actualizas el campeonato)': ('Anunciar la propera cursa (desmarca-ho si només actualitzes el campionat)', 'Annuncia la prossima gara (togli la spunta se aggiorni solo il campionato)'), 'Finalizar torneo': ('Finalitzar torneig', 'Chiudi torneo'), '¿Finalizar el torneo?': ('Finalitzar el torneig?', 'Chiudere il torneo?'), 'Se suman los puntos al campeonato (si no lo has hecho), se quita la próxima carrera del Club y el torneo pasa al historial.': ("Se sumen els punts al campionat (si no ho has fet), es treu la propera cursa del Club i el torneig passa a l'historial.", "I punti vengono sommati al campionato (se non l'hai già fatto), la prossima gara sparisce dal Club e il torneo va nello storico."), 'Finalizar': ('Finalitzar', 'Chiudi'), 'Torneo finalizado': ('Torneig finalitzat', 'Torneo chiuso'), 'Torneos anteriores': ('Tornejos anteriors', 'Tornei precedenti')})
 
 TR.update({'Foto del circuito': ('Foto del circuit', 'Foto del circuito'), 'Pon de fondo una foto o captura del circuito (por ejemplo, la que te pase alguien con iPhone) y calca la pista encima con las piezas. Ajusta el tamaño hasta que una recta de la foto coincida con una recta de la app (54 cm).': ("Posa de fons una foto o captura del circuit (per exemple, la que et passi algú amb iPhone) i calca la pista a sobre amb les peces. Ajusta la mida fins que una recta de la foto coincideixi amb una recta de l'app (54 cm).", "Metti come sfondo una foto o uno screenshot del circuito (per esempio quello che ti passa chi ha l'iPhone) e ricalca la pista sopra con i pezzi. Regola la dimensione finché un rettilineo della foto coincide con uno dell'app (54 cm)."), 'Cambiar foto': ('Canviar foto', 'Cambia foto'), 'Elegir foto': ('Triar foto', 'Scegli foto'), 'Quitar foto': ('Treure foto', 'Rimuovi foto'), 'Ancho de la foto': ('Amplada de la foto', 'Larghezza della foto'), 'Transparencia': ('Transparència', 'Trasparenza'), 'Mover la foto con el dedo (desmárcalo para volver a mover la vista)': ('Moure la foto amb el dit (desmarca-ho per tornar a moure la vista)', 'Sposta la foto con il dito (togli la spunta per tornare a spostare la vista)'), 'Arrastra la foto; vuelve aquí para fijarla': ('Arrossega la foto; torna aquí per fixar-la', 'Trascina la foto; torna qui per fissarla'), 'Foto': ('Foto', 'Foto')})
+
+TR.update({
+ 'Motor central (doble eje, motores PRO).': ('Motor central (doble eix, motors PRO).', 'Motore centrale (doppio albero, motori PRO).'),
+ 'Motor delante (eje simple).': ('Motor davant (eix simple).', 'Motore anteriore (albero singolo).'),
+ 'Motor detrás (eje simple).': ('Motor darrere (eix simple).', 'Motore posteriore (albero singolo).'),
+ 'El {0} no sale en la tabla oficial (es posterior a 2017). Como es de motor central, usa los mismos engranajes que MS y MA.': ("El {0} no surt a la taula oficial (és posterior al 2017). Com que és de motor central, fa servir els mateixos engranatges que MS i MA.", "Il {0} non compare nella tabella ufficiale (è successivo al 2017). Essendo a motore centrale, usa gli stessi ingranaggi di MS e MA."),
+})
+
+TR.update({
+ 'Relación más baja ({0}): más velocidad punta.': ('Relació més baixa ({0}): més velocitat punta.', 'Rapporto più basso ({0}): più velocità massima.'),
+ 'Relación más alta ({0}): más aceleración y fuerza en las rampas.': ('Relació més alta ({0}): més acceleració i força a les rampes.', 'Rapporto più alto ({0}): più accelerazione e spinta sulle rampe.'),
+})
+
+TR.update({
+ 'Para empezar': ('Per començar', 'Per iniziare'),
+ 'Para avanzados': ('Per a avançats', 'Per esperti'),
+ 'Barra más larga = más. Más velocidad = más rápido en recta; más par = mejor aceleración y subida de rampas.': ('Barra més llarga = més. Més velocitat = més ràpid en recta; més parell = millor acceleració i pujada de rampes.', 'Barra più lunga = di più. Più velocità = più veloce in rettilineo; più coppia = migliore accelerazione e salita delle rampe.'),
+})
