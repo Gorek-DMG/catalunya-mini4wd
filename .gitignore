@@ -1,0 +1,14 @@
+# NUNCA subir la firma ni su contraseña
+firma/
+*.jks
+*.keystore
+FIRMA-LEEME.txt
+# compilación
+android-36.jar
+android/build/
+android/assets/
+/*.apk
+*.idsig
+dist/
+__pycache__/
+test/out/

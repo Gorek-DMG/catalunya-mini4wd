@@ -1,4 +1,4 @@
-# Catalunya Mini 4WD · v0.12
+# Catalunya Mini 4WD · v0.13
 
 App del club (Android + web) creada por Gorek para la comunidad catalana: editor de pistas Japan Cup,
 torneos con el reglamento del club, garaje, consejos por pista y club (próxima carrera + campeonato
@@ -53,6 +53,26 @@ Compilar: `KS=firma/catalunya-mini4wd.jks KS_PASS=… tools/build-apk.sh`.
 ## Colores de piezas
 Igualados a los assets de la web (1 px = 1 cm): puente y puente del cambio de carril verdes (sin sombra), bank azul; la ondulada va del color de la recta
 (constante `SKIN` en `src/app.js`).
+
+## v0.13
+- Consejos › Comparativa de motores (sin conexión): datos de la ficha de Tamiya en `MOTOR_INFO`, filtrados por chasis
+  (PRO = doble eje), gráfico velocidad/par en SVG y ficha de cada motor. No se usa la imagen de Tamiya.
+- Consejos › Engranajes por chasis (sin conexión): tabla oficial de Tamiya «Grade-Up Parts Matching List» (09/2017) en
+  `GEAR_TABLE` (relación, engranaje contador, engranaje recto, chasis, nota), corona del eje (`CROWN`) y piñones de 8T
+  (`PIN_TXT`). Se puede compartir como imagen. Los puntos se leyeron del PDF detectando las celdas automáticamente.
+- Corregido: el FM-A no es de doble eje (usa motores normales); `PRO` = MA, MS, VZ.
+- Garaje › Lista de deseos: «¡Conoce nuevos coches!» abre las novedades Mini 4WD de tamiya.com.
+
+## v0.12.2
+- Ondulada, salto y puente cuentan como rectas al generar y al cerrar (`workInvOf` + `decorate`).
+- Banks por parejas en rectas opuestas (sus 28 cm se compensan). Puentes para cruces en 8 (`crossings`).
+- `overlaps` ya no da falsos choques con piezas cortas (mide la distancia a lo largo del recorrido).
+- Cerrar pista: si no llega con vuestras piezas, dice cuáles faltarían y deja «Cerrar igualmente».
+
+## v0.12.1
+- Generador por tramos (`MACROS`: rectas de 1–4, curvas de 45°/90°, horquillas, eses, chicanes), hasta 2 cambios de
+  carril en rectas largas, tipos Sencilla / Normal / Ambiciosa (usa casi todo el inventario). Puntuación (`trackScore`)
+  que premia horquillas, cambios de sentido y rectas largas. El cierre (A*) ya cuenta el inventario mientras busca.
 
 ## v0.12
 - Circuitos › ⋯ › Mis piezas: inventario por pieza física (`m4b.inv`; curva = L o R, cambio = X o Y, rampa = U o D).
