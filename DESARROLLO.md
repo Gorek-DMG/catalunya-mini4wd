@@ -1,4 +1,4 @@
-# Catalunya Mini 4WD · v0.13
+# Catalunya Mini 4WD · v0.13.1
 
 App del club (Android + web) creada por Gorek para la comunidad catalana: editor de pistas Japan Cup,
 torneos con el reglamento del club, garaje, consejos por pista y club (próxima carrera + campeonato
@@ -53,6 +53,9 @@ Compilar: `KS=firma/catalunya-mini4wd.jks KS_PASS=… tools/build-apk.sh`.
 ## Colores de piezas
 Igualados a los assets de la web (1 px = 1 cm): puente y puente del cambio de carril verdes (sin sombra), bank azul; la ondulada va del color de la recta
 (constante `SKIN` en `src/app.js`).
+
+## v0.13.1
+- Engranajes: nombre del color de cada código (`GNAME`), orden de más velocidad a más aceleración y guía velocidad/aceleración.
 
 ## v0.13
 - Consejos › Comparativa de motores (sin conexión): datos de la ficha de Tamiya en `MOTOR_INFO`, filtrados por chasis
